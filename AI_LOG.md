@@ -12,8 +12,12 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 
 ### Entry 1: two solutions, compared
 
-- **The prompt (or a summary of it):**
-- **What the AI produced:**
-- **What was wrong or missing, and how I found it:**
-- **What I changed:**
-- **One thing I learned:**
+- **The prompt (or a summary of it):** I asked AI for two ways to sort diary entries by date and title and explain their time complexity.
+
+- **What the AI produced:** AI gave me a switch statement solution and a switch expression solution. Both use O(n log n) sorting and make a copy of the original list.
+
+- **What was wrong or missing, and how I found it:** Both solutions passed all 7 tests. The tests confirmed that sorting works and leaves the original list unchanged.
+
+- **What I changed:** I tested both solutions and kept the switch statement solution because it was easier for me to understand.
+
+- **One thing I learned:** I learned how to sort a copy of a list using compareTo without changing the original list.

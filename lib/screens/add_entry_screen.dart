@@ -43,12 +43,18 @@ class _AddEntryScreenState extends State<AddEntryScreen> {
 
   /// Runs when the user taps Save.
   void _save() {
-    // TODO 7: If the form validates (as `_submit` does in
-    // name_form_screen.dart), make an `Entry` from the trimmed text of the
-    // two controllers, `DateTime.now()` as its date, and `_mood`. Hand it
-    // back with `widget.onSave(...)`. Then close this screen with
-    // `Navigator.pop(context)`.
+  if (_formKey.currentState!.validate()) {
+    final entry = Entry(
+      title: _titleController.text.trim(),
+      body: _bodyController.text.trim(),
+      date: DateTime.now(),
+      mood: _mood,
+    );
+
+    widget.onSave(entry);
+    Navigator.pop(context);
   }
+}
 
   /// One mood the user can pick. The chip for the picked mood is filled.
   Widget _moodChip(Mood mood) {
